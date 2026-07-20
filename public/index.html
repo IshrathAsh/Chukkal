@@ -27,6 +27,7 @@
         <p class="logo-sub">Dots & Boxes • Local WiFi Multiplayer</p>
       </div>
 
+      <div class="landing-body">
       <div class="glass-card main-card">
         <div class="form-group">
           <label for="nickname-input">Your Nickname</label>
@@ -50,10 +51,10 @@
 
         <div class="app-drawer-section">
           <label class="drawer-label">Host a Local Game</label>
-          <div class="app-drawer">
+          <div class="app-drawer-grid">
             <!-- Dots & Boxes App Card -->
-            <div class="app-card" id="app-card-dots">
-              <div class="app-icon dots-icon">
+            <div class="app-card theme-dots" id="app-card-dots">
+              <div class="app-card-icon">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                   <circle cx="6" cy="6" r="2" fill="currentColor"/>
                   <circle cx="18" cy="6" r="2" fill="currentColor"/>
@@ -63,16 +64,16 @@
                   <line x1="8" y1="6" x2="16" y2="6" stroke-dasharray="3 3"/>
                 </svg>
               </div>
-              <div class="app-info">
-                <span class="app-title">Dots & Boxes</span>
-                <span class="app-desc">Connect dots to close boxes and claim territory.</span>
+              <div class="app-card-content">
+                <span class="app-card-title">Dots & Boxes</span>
+                <span class="app-card-desc">Connect dots to close boxes and claim territory.</span>
               </div>
-              <button class="btn-app-launch" id="launch-dots-btn">Host</button>
+              <button class="app-card-launch" id="launch-dots-btn">Host</button>
             </div>
 
             <!-- Tapatan App Card -->
-            <div class="app-card" id="app-card-tapatan">
-              <div class="app-icon tapatan-icon">
+            <div class="app-card theme-tapatan" id="app-card-tapatan">
+              <div class="app-card-icon">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
                   <circle cx="12" cy="12" r="3" fill="currentColor"/>
                   <circle cx="4" cy="4" r="2" fill="currentColor"/>
@@ -80,11 +81,11 @@
                   <line x1="6" y1="6" x2="18" y2="18"/>
                 </svg>
               </div>
-              <div class="app-info">
-                <span class="app-title">Tapatan</span>
-                <span class="app-desc">Align 3 coins. Features Hard Mode (No Diagonals).</span>
+              <div class="app-card-content">
+                <span class="app-card-title">Tapatan</span>
+                <span class="app-card-desc">Align 3 coins. Features Hard Mode (No Diagonals).</span>
               </div>
-              <button class="btn-app-launch" id="launch-tapatan-btn">Host</button>
+              <button class="app-card-launch" id="launch-tapatan-btn">Host</button>
             </div>
           </div>
         </div>
@@ -109,6 +110,7 @@
         <p class="troubleshoot-tip" style="margin-top: 15px; font-size: 0.85rem; color: var(--text-secondary); line-height: 1.4; border-top: 1px solid var(--border-card); padding-top: 12px;">
           💡 <strong>macOS/iOS Tip:</strong> If other devices can't connect to your Mac, ensure the Mac's firewall is off or allows incoming connections for Node (System Settings &gt; Network &gt; Firewall) and that "Local Network" access permission is enabled on your mobile browser.
         </p>
+      </div>
       </div>
     </section>
 
